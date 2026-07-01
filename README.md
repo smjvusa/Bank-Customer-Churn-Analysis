@@ -134,7 +134,7 @@ Bank-Customer-Churn-Prediction/
 ## How to Run
 
 ```bash
-git clone https://github.com/yourusername/bank-customer-churn-prediction.git
+git clone https://github.com/smjvusa/bank-customer-churn-prediction.git
 cd bank-customer-churn-prediction
 pip install -r requirements.txt
 # Download the dataset and place it in a data/ folder
